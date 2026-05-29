@@ -9,8 +9,6 @@
 # testing
 /coverage
 /.nyc_output
-.babelrc.js
-.babel_
 
 # next.js
 /.next/
